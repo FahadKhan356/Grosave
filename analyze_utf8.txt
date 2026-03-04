@@ -1,0 +1,30 @@
+﻿Analyzing grosave...                                            
+
+warning - Unused import: '../../data/repositories/firebase_auth_repository.dart' - lib\core\providers\repository_providers.dart:8:8 - unused_import
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\providers\repository_providers.dart:22:35 - extra_positional_arguments_could_be_named
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\providers\repository_providers.dart:26:36 - extra_positional_arguments_could_be_named
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\providers\repository_providers.dart:30:36 - extra_positional_arguments_could_be_named
+warning - Unused import: 'package:google_fonts/google_fonts.dart' - lib\core\theme\app_theme.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:49:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:55:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:119:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:125:48 - deprecated_member_use
+   info - The variable name 'FromFirestore' isn't a lowerCamelCase identifier - lib\data\models\user_model.dart:25:21 - non_constant_identifier_names
+   info - Statements in an if should be enclosed in a block - lib\presentation\auth\screens\signup_screen.dart:114:25 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\grocery\screens\grocery_lists_screen.dart:119:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\grocery\screens\grocery_lists_screen.dart:163:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\grocery\screens\grocery_lists_screen.dart:179:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\home\screens\home_tab.dart:90:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\home\screens\home_tab.dart:125:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\home\screens\home_tab.dart:188:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\home\screens\home_tab.dart:190:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\onboarding\screens\onboarding_screen.dart:125:56 - deprecated_member_use
+warning - The value of the field '_name' isn't used - lib\presentation\pantry\screens\add_pantry_item_screen.dart:16:10 - unused_field
+warning - The value of the field '_quantity' isn't used - lib\presentation\pantry\screens\add_pantry_item_screen.dart:18:10 - unused_field
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\pantry\screens\add_pantry_item_screen.dart:97:17 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\presentation\pantry\screens\add_pantry_item_screen.dart:129:27 - curly_braces_in_flow_control_structures
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\pantry\screens\add_pantry_item_screen.dart:139:23 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\pantry\screens\pantry_screen.dart:60:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\pantry\screens\pantry_screen.dart:94:63 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
